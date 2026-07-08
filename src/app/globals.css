@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --color-noir: #100c0a;
+  --color-noir-profond: #080605;
+  --color-creme: #f3e9dd;
+  --color-creme-doux: #e8dccb;
+  --color-or: #c9a24b;
+  --color-bronze: #b8895a;
+  --color-cacao: #6b4429;
+
+  --font-display: var(--font-fraunces), "Fraunces", serif;
+  --font-body: var(--font-jost), "Jost", sans-serif;
+}
+
+html {
+  background: var(--color-noir);
+}
+
+body {
+  background: var(--color-noir);
+  color: var(--color-creme);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--color-or);
+  color: var(--color-noir);
+}
+
+::-webkit-scrollbar { width: 9px; }
+::-webkit-scrollbar-track { background: var(--color-noir); }
+::-webkit-scrollbar-thumb { background: #3a2c20; border-radius: 999px; }
+::-webkit-scrollbar-thumb:hover { background: var(--color-bronze); }
+
+:focus-visible {
+  outline: 1px solid var(--color-or);
+  outline-offset: 4px;
+}
+
+/* Filet doré animé au survol */
+@utility gold-underline {
+  background-image: linear-gradient(to right, var(--color-or), var(--color-or));
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 0% 1px;
+  transition: background-size 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.gold-underline:hover {
+  background-size: 100% 1px;
+}
+
+/* Contour typographique fantôme */
+@utility text-outline {
+  -webkit-text-stroke: 1px rgb(201 162 75 / 0.35);
+  color: transparent;
+}
+
+@keyframes grain-drift {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(-2%, 1%); }
+}

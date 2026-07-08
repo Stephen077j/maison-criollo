@@ -1,0 +1,58 @@
+[
+  {
+    "slug": "sambirano-72",
+    "name": "Sambirano",
+    "region": "Vallée du Sambirano, Ambanja",
+    "cocoaPercent": 72,
+    "priceEur": 14,
+    "intensity": 3,
+    "notes": ["Fruits rouges", "Agrumes confits", "Miel"],
+    "description": "Notre grand cru signature. Le cacao Trinitario de la vallée du Sambirano, mûri sous le microclimat le plus réputé de Madagascar, révèle une acidité vive et fruitée unique au monde.",
+    "story": "Ici, la rivière Sambirano dépose depuis des millénaires un limon volcanique d'une richesse rare. Les cabosses y prennent une vivacité que nul autre terroir ne reproduit — c'est la carte d'identité aromatique de Madagascar.",
+    "wrapper": "linear-gradient(150deg,#7a2f22 0%,#4a1a13 60%,#2a0f0a 100%)",
+    "accent": "#c9744e",
+    "harvest": "Récolte manuelle, mars-mai"
+  },
+  {
+    "slug": "andapa-85",
+    "name": "Andapa",
+    "region": "Massif de Marojejy, SAVA",
+    "cocoaPercent": 85,
+    "priceEur": 16,
+    "intensity": 5,
+    "notes": ["Cacao intense", "Bois précieux", "Réglisse"],
+    "description": "Pour les amateurs de puissance. 85 % de pure fève d'Andapa, torréfiée longue et lente, sans détour ni sucre superflu. Une architecture aromatique verticale.",
+    "story": "Au pied du parc de Marojejy, les fèves poussent à l'ombre des forêts primaires. Cette canopée dense concentre les tanins et donne un chocolat profond, presque minéral, qui se déguste comme un grand vin.",
+    "wrapper": "linear-gradient(150deg,#3a241a 0%,#241610 60%,#120b08 100%)",
+    "accent": "#a9784f",
+    "harvest": "Récolte manuelle, avril-juin"
+  },
+  {
+    "slug": "mananjary-lacte",
+    "name": "Mananjary",
+    "region": "Côte Est, Vatovavy",
+    "cocoaPercent": 45,
+    "priceEur": 13,
+    "intensity": 2,
+    "notes": ["Caramel", "Lait entier", "Vanille Bourbon"],
+    "description": "Notre lacté d'exception, rehaussé de vanille Bourbon de la SAVA. Rondeur, longueur, gourmandise maîtrisée — le lacté réinventé pour les palais exigeants.",
+    "story": "Sur la côte est battue par les alizés, le cacao de Mananjary développe une douceur naturelle. Nous l'assemblons à la vanille voisine pour un lacté qui n'a rien de sage.",
+    "wrapper": "linear-gradient(150deg,#b07a4a 0%,#8a5a33 60%,#5c3a20 100%)",
+    "accent": "#e0b483",
+    "harvest": "Récolte manuelle, mai-juillet"
+  },
+  {
+    "slug": "ambanja-100",
+    "name": "Ambanja Nature",
+    "region": "Ambanja, Diana",
+    "cocoaPercent": 100,
+    "priceEur": 18,
+    "intensity": 5,
+    "notes": ["Fève pure", "Épices sèches", "Tabac blond"],
+    "description": "L'expression absolue. 100 % cacao, aucune addition. Une édition confidentielle pour explorer la fève d'Ambanja dans sa vérité la plus nue.",
+    "story": "Faire un 100 % buvable est un art. Il exige une fève d'exception et une torréfaction au degré près. Seules les meilleures cabosses d'Ambanja passent cette sélection — moins de 3 % de notre récolte.",
+    "wrapper": "linear-gradient(150deg,#2a1a12 0%,#1a0f0a 60%,#0d0705 100%)",
+    "accent": "#8a6a4a",
+    "harvest": "Édition limitée, 2025"
+  }
+]

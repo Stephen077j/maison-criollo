@@ -1,0 +1,5 @@
+[
+  { "id": "n1", "title": "Le Sambirano, joyau cacaoyer du monde", "date": "2026-06-20", "category": "Terroir", "excerpt": "Pourquoi cette vallée du nord-ouest produit un cacao que les chocolatiers du monde entier s'arrachent." },
+  { "id": "n2", "title": "De la fève à la tablette : nos 14 étapes", "date": "2026-05-28", "category": "Savoir-faire", "excerpt": "Fermentation, séchage, torréfaction, conchage — le chemin patient qui transforme une cabosse en grand cru." },
+  { "id": "n3", "title": "Déguster un chocolat comme un grand vin", "date": "2026-04-30", "category": "Art de vivre", "excerpt": "L'œil, le cassé, le nez, la fonte : le rituel en quatre temps pour révéler toute la palette d'un cru." }
+]
